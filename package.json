@@ -1,0 +1,23 @@
+{
+  "name": "matrix-media",
+  "version": "1.0.0",
+  "description": "Matrix Media WordPress Theme - Build Tools",
+  "private": true,
+  "engines": {
+    "node": "20.x"
+  },
+  "scripts": {
+    "build": "gulp dist",
+    "minify": "gulp build",
+    "watch": "gulp watch",
+    "clean": "gulp clean"
+  },
+  "devDependencies": {
+    "del": "^6.1.1",
+    "gulp": "^4.0.2",
+    "gulp-clean-css": "^4.3.0",
+    "gulp-rename": "^2.0.0",
+    "gulp-terser": "^2.1.0",
+    "gulp-zip": "^5.0.1"
+  }
+}

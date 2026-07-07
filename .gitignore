@@ -1,0 +1,36 @@
+# Agents
+.agents/
+CLAUDE.md
+AGENTS.md
+
+# Logs
+*.log
+
+# Backup files
+*.bak
+*.backup
+
+# IDE
+.vscode/
+.idea/
+.zed/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# PHP
+.phpunit.result.cache
+
+# Composer
+vendor/
+
+# Build
+acf-json/
+build/
+dist/
+assets/css/min/
+assets/js/min/
